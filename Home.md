@@ -1,6 +1,6 @@
 ## Welcome to the default guide for making StS mods.
 
-The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wishing to make mods from more than a completely empty canvas, and less than a complicated, full-feature pre-existing mod with many parts. It's also for those who just want to reference it's code while learning to mod StS from scratch (you can learn that via the [BaseMod wiki](https://gi.thub.com/daviscook477/BaseMod/wiki))
+The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wishing to make mods from more than a completely empty canvas, and less than a complicated, pre-existing mod with many parts. It's also for those who just want to reference it's code while learning to mod StS from scratch (you can learn that via the [BaseMod wiki](https://gi.thub.com/daviscook477/BaseMod/wiki))
 
 ---
 
