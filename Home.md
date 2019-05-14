@@ -26,4 +26,4 @@ The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wi
 ---
 
 ### Gettings Started:
-[Step 1: Setting up your development enviornment](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-1:-Setting-up-your-development-enviornment)
+[Step 1: Setting Up Your Development Environment](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-1:-Setting-Up-Your-Development-Environment)
