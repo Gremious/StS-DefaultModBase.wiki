@@ -41,6 +41,7 @@ Right click on the DefaultMod project and press Jump to Sources. Alternativelly,
 ![](https://i.imgur.com/5V6h5fJ.png)
 
 This should open your pom.xml (Look at the top and double-check that that's the file opened).
+
 ![](https://i.imgur.com/XWXZkIS.png)
 
 You will need a 3 other mods in order to be able to build this/your mod:
