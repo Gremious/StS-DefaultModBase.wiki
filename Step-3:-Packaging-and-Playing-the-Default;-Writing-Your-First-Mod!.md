@@ -16,11 +16,11 @@ You can also asign a shortcut to the both those commands by opening the Lifecycl
 
 You can now find your mod in `[slay the spire install folder]/mods/[name_of_mod_as_it_is_in_pom].jar`. If you  can't find it, check at the bottom of your pom.xml for the location.
 
-You should be able to run Slay the Spire through Steam by selecting `Play With Mods` and selecting it.
+You should be able to run Slay the Spire through Steam by selecting `Play With Mods` and selecting it. But Wait! Running via debug is way better and cooler!:
 
-### BUT WAIT
+### Setting-up Debugging
 
-If you wanna run it with IntelliJ and get cool features such as:
+If you wanna run MtS through IntelliJ and get cool features such as:
  - Clickable line numbers when you get a crash-log that'll instantly direct you to where your error is:
  - Searchable log by pressing ctrl+f
  - The ability to use debug mode for things like breaks and step-by-step code exectuion
