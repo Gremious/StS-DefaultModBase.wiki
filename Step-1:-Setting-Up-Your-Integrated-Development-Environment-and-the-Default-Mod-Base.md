@@ -71,4 +71,4 @@ Click the refresh icon to load your dependencies from the pom.xml into your proj
 (If it asks you, just enable auto-import).
 
 You are now ready to read the Default's code!
-Proceed to [Step 2: Setting up the Default Mod for Packaging!](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-2:-Setting-up-the-Default-Mod-for-Packaging)
+Proceed to [Step 2: Setting up the Default Mod for Packaging](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-2:-Setting-up-the-Default-Mod-for-Packaging)!
