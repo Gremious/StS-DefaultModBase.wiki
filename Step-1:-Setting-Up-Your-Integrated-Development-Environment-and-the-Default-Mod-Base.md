@@ -33,11 +33,11 @@ If it cannot find any projects, tick this box and try pressing next again.
 ![](https://i.imgur.com/CmQqzUS.png)
 
 ### Adding Dependencies
-Click on the Maven tab (not "Project!") on the right of the editor (ignoring that this image shows it to the left). If you do not have a Maven tab, double-tap Shift to open the intelliJ search (your best friend!) and type "Maven" - you'll find it there. Alternatively, it's in *View -> Tool Windows -> Maven Projects*
+Click on the Maven tab (not "Project!") on the right of the editor. If you do not have a Maven tab, double-tap Shift to open the intelliJ search (your best friend!) and type "Maven" - you'll find it there. Alternatively, it's in `View -> Tool Windows -> Maven Projects`.
 
-Right click on the DefaultMod project and press Jump to Sources. Alternativelly, press F4.
+Right click on the DefaultMod project and press Jump to Sources. Alternativelly, click it and press F4.
 
-![](https://i.imgur.com/rZfME3t.png)
+![](https://i.imgur.com/5V6h5fJ.png)
 
 This should open your pom.xml (Look at the top and double-check that that's the file opened).
 ![](https://i.imgur.com/XWXZkIS.png)
