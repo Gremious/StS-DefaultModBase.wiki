@@ -65,5 +65,10 @@ Name your mod a nice name change the steam path to correctly reflect your steama
 Scroll down and check all the locations of the dependencies to make sure they point to existing files.
 
 Click the refresh icon to load your dependencies from the pom.xml into your project.
+
+![](https://i.imgur.com/rK9uBla.png)
+
 (If it asks you, just enable auto-import).
+
 You are not ready to read the Default's code!
+Proceed to [Step 2: Setting up the Default Mod for Packaging!](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-2:-Setting-up-the-Default-Mod-for-Packaging)
