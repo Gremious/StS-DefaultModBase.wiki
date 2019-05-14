@@ -1,5 +1,3 @@
-## Setting Up Your Development Environment
-
 ### Download the Default Mod Repository
 Download this repository as a zip. Unzip where you want to set up your dev environment.
 
