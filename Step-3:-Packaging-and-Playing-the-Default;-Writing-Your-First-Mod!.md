@@ -27,7 +27,10 @@ If you wanna run it with IntelliJ and get cool features such as:
 
 Do the following:
 
+(0. Thank kio for the original version of this debugging guide)
+
 1. Press the **"Add Configuration..."** button at the top right of your screen.
+
 ![](https://i.imgur.com/ZJd7O73.png)
 
 2. Press the plus button at the top left of the newly opened window
@@ -42,6 +45,7 @@ Do the following:
 6. Point **"Working directory"** to your Slay the Spire install directory
  
 ![](https://i.imgur.com/AgcAOoF.png)
+
 7. Make sure ModTheSpire is now select and press the debug icon or keyboard shortcut to run ModTheSpire through IntelliJ in debug mode!
 
 ![](https://i.imgur.com/TkNZAeK.png)
