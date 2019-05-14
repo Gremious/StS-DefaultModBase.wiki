@@ -44,7 +44,7 @@ Right click on the DefaultMod project and press Jump to Sources. Alternativelly,
 
 This should open your pom.xml (Look at the top and double-check that that's the file opened).
 
-![](https://i.imgur.com/XWXZkIS.png)
+![](https://i.imgur.com/IQh9WS6.png)
 
 You will need a 3 other mods in order to be able to build this/your mod:
 BaseMod, ModTheSpire, and (for this mod specifically but it's a great utility for everyone:)  StSlib
