@@ -25,9 +25,11 @@ Unzip where you want to set up your dev environment. I would
 Once you start IntelliJ press Import Project
 
 ![](https://i.imgur.com/tmHESGB.png)
+
 And select the Default folder you downloaded in the previous step.
 
 ![](https://i.imgur.com/RgBwcEC.png)
+
 Select Maven -> press next until your project is built.
 If it cannot find any projects, tick this box and try pressing next again.
 
