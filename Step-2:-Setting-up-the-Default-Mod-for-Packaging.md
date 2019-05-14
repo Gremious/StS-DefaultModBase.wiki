@@ -8,4 +8,5 @@ There are some files named in such a way to tell you not to edit them - don't ed
 
 --- 
 
-Once you believe you are done with the commments in the main file, it's time to package and play the Default!
+Once you believe you are done with the commments in the main file, it's time to proceed to [Step 3: Packaging and Playing the Default; Writing Your First Mod!](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-3:-Packaging-and-Playing-the-Default;-Writing-Your-First-Mod!)
+
