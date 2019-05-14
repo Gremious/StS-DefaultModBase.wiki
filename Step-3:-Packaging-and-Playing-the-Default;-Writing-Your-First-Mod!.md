@@ -46,7 +46,7 @@ Do the following:
  
 ![](https://i.imgur.com/AgcAOoF.png)
 
-7. Make sure ModTheSpire is now select and press the debug icon or keyboard shortcut to run ModTheSpire through IntelliJ in debug mode!
+7. Make sure ModTheSpire is selected and press the debug icon or keyboard shortcut to run ModTheSpire through IntelliJ in debug mode!
 
 ![](https://i.imgur.com/TkNZAeK.png)
 
