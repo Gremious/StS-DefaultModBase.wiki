@@ -21,7 +21,7 @@ The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wi
 	 - PSD files for the cardbacks/char/energy orb/etc;
 	 - A GitHub branch with a small kotlin x java implementation example (java seems to be necessary for [SpirePatches](https://github.com/kiooeht/ModTheSpire/wiki/SpirePatch) to work);
 	 - TODO: Branches with pre-deleted items to start mods that exclusively add relics/cards/potions;
-	 - TODO: Uncommented, clonable "quickstart" branch;
+	 - [Uncommented, clonable "quickstart" branch;](https://github.com/Gremious/StS-DefaultModBase/tree/quickStart)
 
 ---
 
