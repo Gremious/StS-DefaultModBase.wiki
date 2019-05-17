@@ -20,7 +20,10 @@ The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wi
 	 - A spreadsheet of the number of cards in the basegame classes by type/cost/rarity;
 	 - PSD files for the cardbacks/char/energy orb/etc;
 	 - A GitHub branch with a small kotlin x java implementation example (java seems to be necessary for [SpirePatches](https://github.com/kiooeht/ModTheSpire/wiki/SpirePatch) to work);
-	 - TODO: Branches with pre-deleted items to start mods that exclusively add relics/cards/potions;
+	 - A Branch with pre-deleted items to start mods that exclusively add:
+	 	 * [Relics](https://github.com/Gremious/StS-DefaultModBase/tree/onlyRelics)
+	 	 * [TODO: Events]()
+	 	 * [TODO: Base-ClassCards]()
 	 - [Uncommented, clonable "quickstart" branch;](https://github.com/Gremious/StS-DefaultModBase/tree/quickStart)
 
 ---
