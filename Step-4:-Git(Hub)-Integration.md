@@ -11,10 +11,10 @@ https://www.jetbrains.com/help/idea/github.html
 
 ---
 
-#### Step ?: Create a GitHub account
+#### Step 0: Create a GitHub account
 If you don't have one already, go ahead and create a GitHub Account (https://github.com/join).
 
-#### Step ?: Download and Install git
+#### Step 1: Download and Install git
 We can't use git if we don't have it, so hop on over the the [git website](https://git-scm.com/downloads) and download the latest version for your OS.
 
 You can leave every setting at default and just press next until you hit install, however, please take a note of 2 things:
@@ -27,7 +27,7 @@ You can leave every setting at default and just press next until you hit install
 
 You can also select a different text editor for git related files (like notepad++ or whatever you like to use) if you want, when you reach that setting.
 
-#### Step ?: Point IntelliJ to your Git installation
+#### Step 2: Point IntelliJ to your Git installation
 Open up the settings (Ctrl+Alt+S) and type in `git` in the settings search bar.
 
 In the `Path to Git executable`, Point IntellIJ to `git.exe`, which will be where you installed Git.
@@ -37,7 +37,7 @@ You can press the `Test` button to make sure it works.
 
 ![enter image description here](https://i.imgur.com/mnvspXO.png)
 
-#### Step ?: Point IntelliJ to your GitHub Account
+#### Step 3: Point IntelliJ to your GitHub Account
 
 While we're here, press the `GitHub` button just bellow Git on the left hand side.
 
@@ -45,14 +45,14 @@ Press the Plus button on the left, and login to your GitHub account.
 
 ![enter image description here](https://i.imgur.com/UtCXIKJ.png)
 
-#### Step ?: Gitignore
+#### Step 4: Gitignore
 Before we start a repo, we'll need a `.gitignore` file. By default, git will want to keep track of every single file in the project directory. This can get unnecessarily messy if it starts tracking all your intelliJ project settings/maven option files/etc, as it makes it increadibly easy to accidentally [push](https://www.git-tower.com/learn/git/commands/git-push) (read: upload) those unnecessary files to GitHub, cluttering your project.
  
 The Default comes with a the standard GitHub-provided java gitignore, with 1 added line to exclude spriter autosave animation files. If you're curious, you can see the list of which files it ignores by opening it in any text editor. Of course, you can also edit it if you want (for exmaple, you can exclude psd files from being under version control (and with that, likely uploaded to GitHub) by adding `*.psd` to it).
 
 To add that `.gitignore` file to your mod, just copy and paste from the root folder of the default (You'll find it next to the `README.md` and `LICENSE` files) to `theDefault` folder, or whichever folder has has your `pom.xml` in it.
  
-#### Step ?: Enabling Local Repository in IntelliJ
+#### Step 5: Enabling Local Repository in IntelliJ
 
  In the top menu, select `VCS` > `Enable Version Control Integration...`
  ![enter image description here](https://i.imgur.com/g8OIi3R.png)
@@ -86,7 +86,7 @@ This message box will likely pop-up every time you commit , simply press `Commit
 Same with the following TODO pop-up.
 
 
-#### Step ?: Setting Up a Remote Repository on GitHub
+#### Step 6: Setting Up a Remote Repository on GitHub
 
 Sharing a new project on GitHub is pleasantly simple with IntelliJ.
 
@@ -103,7 +103,7 @@ Wait for it to create your new repo and push all the files!
 
 ![enter image description here](https://i.imgur.com/WbcLlbY.png)
 
-#### Step ?: Commiting, Uploading and Sharing Files and Changes.
+#### Step 7: Commiting, Uploading and Sharing Files and Changes.
 
 Save early, save often! A commit is a snapshot of your code. Through them, you can review your code history, and reset back if you screw up. There's no such thing as too-small of a commit, as they help track and revert individual changes. Always commit before and after big changes too, such as mass-refactors, in case they break lots of unexpected things!
 
