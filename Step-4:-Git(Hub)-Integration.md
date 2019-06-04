@@ -57,6 +57,7 @@ To add that `.gitignore` file to your mod, just copy and paste from the root fol
 Select Git and press OK.
 
 ![enter image description here](https://i.imgur.com/qwZLICy.png)
+
 Congratulation, you have a local repoistory!
 
 You can start [commiting](https://www.git-tower.com/learn/git/commands/git-commit) changes to it via one of three ways:
@@ -95,6 +96,7 @@ Give it a nice name and a temporary description. If you don't want it to be visi
 
 
 ![enter image description here](https://i.imgur.com/v6cUxXn.png)
+
 Wait for it to create your new repo and push all the files!
 
 ![enter image description here](https://i.imgur.com/WbcLlbY.png)
@@ -123,4 +125,5 @@ If you want to upload your changes to your GitHub repo, simply open the terminal
 You can share your code by browsing and linking it directly from your GitHub, or, by right-clicking an opened file you wish to share and pressing `Open on GitHub`. 
 
 ![enter image description here](https://i.imgur.com/A4ChNqw.png)
+
 You can also create [Gists](https://help.github.com/en/articles/about-gists) of any selected file or code, in order to share ether the whole file or code snippets.
