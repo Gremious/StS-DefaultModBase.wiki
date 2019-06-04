@@ -33,6 +33,7 @@ Open up the settings (Ctrl+Alt+S) and type in `git` in the settings search bar.
 In the `Path to Git executable`, Point IntellIJ to `git.exe`, which will be where you installed Git.
 
 ![enter image description here](https://i.imgur.com/rSmSAa5.png)
+
 You can press the `Test` button to make sure it works.
 
 ![enter image description here](https://i.imgur.com/mnvspXO.png)
@@ -55,7 +56,9 @@ To add that `.gitignore` file to your mod, just copy and paste from the root fol
 ### Step 5: Setting Up a Local Repository from IntelliJ
 
  In the top menu, select `VCS` > `Enable Version Control Integration...`
+
  ![enter image description here](https://i.imgur.com/g8OIi3R.png)
+
 Select Git and press OK.
 
 ![enter image description here](https://i.imgur.com/qwZLICy.png)
@@ -76,6 +79,7 @@ In order to make sure everything is correct at a glance, let's use step 2 or 3. 
 Checkbox all Unversioned Files
 
 ![enter image description here](https://i.imgur.com/mMuefMs.png)
+
 Make sure your `.idea` folder or any files from it aren't present here (If they are, retrace your steps in regards to the `.gitignore`).
 
 If it isn't, just write the `Initial Commit` message and press `Commit`!
@@ -83,8 +87,8 @@ If it isn't, just write the `Initial Commit` message and press `Commit`!
 This message box will likely pop-up every time you commit , simply press `Commit` to continue.
 
 ![enter image description here](https://i.imgur.com/r2UnJxl.png)
-Same with the following TODO pop-up.
 
+Same with the following TODO pop-up.
 
 ### Step 6: Setting Up a Remote Repository on GitHub
 
@@ -114,6 +118,7 @@ Let's imagine you made a new card, (or part of a card (or even just added a comm
 When you create a new file, IntelliJ will ask you if you want to add it to Version Control
 
 ![enter image description here](https://i.imgur.com/7MsGHyR.png)
+
 You can press `Add`, and changes to that file will start being tracked.
 
 (You'll notice that new files are highlighted in green, while changed ones already under VCS in blue. If you find a color you want to know about, you can read about them [here](https://www.jetbrains.com/help/idea/file-status-highlights.html) if you'd like.)
