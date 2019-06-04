@@ -52,6 +52,10 @@ Do the following:
 
 ## Going Further
 
+### Version Control
+
+Wanna put your mod on GitHub to share your code with others? Or use git for Version Control in order to revert changes in case you make a mistake? Continue to [Step 4: Git(Hub) Integration](https://github.com/Gremious/StS-DefaultModBase/wiki/Step-4:-Git(Hub)-Integration).
+
 ### Looking at the Game's Source Code
 
 What else can I do with `AbstractCard` or `AbstractDungeon`? How does the Silent's `Choke` really work? How does Slay the Spire work under the hood. A lot of these questions can be answered by looking at the game's source code. You can do this by decompiling the game. 
