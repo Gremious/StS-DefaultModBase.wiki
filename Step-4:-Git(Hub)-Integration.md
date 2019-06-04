@@ -9,6 +9,8 @@ https://www.jetbrains.com/help/idea/set-up-a-git-repository.html
 
 https://www.jetbrains.com/help/idea/github.html
 
+---
+
 #### Step ?: Create a GitHub account
 If you don't have one already, go ahead and create a GitHub Account (https://github.com/join).
 
