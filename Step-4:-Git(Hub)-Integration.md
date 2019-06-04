@@ -107,6 +107,8 @@ Wait for it to create your new repo and push all the files!
 
 Save early, save often! A commit is a snapshot of your code. Through them, you can review your code history, and reset back if you screw up. There's no such thing as too-small of a commit, as they help track and revert individual changes. Always commit before and after big changes too, such as mass-refactors, in case they break lots of unexpected things!
 
+---
+
 Let's imagine you made a new card, (or part of a card (or even just added a comment you deem is good enough to deserve it's own commit)).
 
 When you create a new file, IntelliJ will ask you if you want to add it to Version Control
@@ -114,13 +116,13 @@ When you create a new file, IntelliJ will ask you if you want to add it to Versi
 ![enter image description here](https://i.imgur.com/7MsGHyR.png)
 You can press `Add`, and changes to that file will start being tracked.
 
-You'll notice that new files are highlighted in green, while changed ones already under VCS in blue. You can read about the colorings [here](https://www.jetbrains.com/help/idea/file-status-highlights.html).
+(You'll notice that new files are highlighted in green, while changed ones already under VCS in blue. If you find a color you want to know about, you can read about them [here](https://www.jetbrains.com/help/idea/file-status-highlights.html) if you'd like.)
 
 Once you want to commit some changes, the fastest way is to simply press Alt+F12 (Though I do recommend binding that to something faster/nicer like Alt+ ` )  to open the terminal and type
 
-```git commit -am "Added my cool card, or whatever your commit message is"```
+```git commit -am "Added my cool card, or whatever your nice and descriptive commit message is"```
 
-You can just do that every time you want to commit, which saves you from going through intelliJ's  gui loading and multiple confirmation pop-ups.
+You can just do that every time you want to commit, which saves you from going through intelliJ's gui loading and multiple confirmation pop-ups.
 
 If you want to upload your changes to your GitHub repo, simply open the terminal and type `git push` - done, your changes are uploaded!
 
