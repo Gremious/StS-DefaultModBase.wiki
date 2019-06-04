@@ -52,7 +52,7 @@ The Default comes with a the standard GitHub-provided java gitignore, with 1 add
 
 To add that `.gitignore` file to your mod, just copy and paste from the root folder of the default (You'll find it next to the `README.md` and `LICENSE` files) to `theDefault` folder, or whichever folder has has your `pom.xml` in it.
  
-### Step 5: Enabling Local Repository in IntelliJ
+### Step 5: Setting Up a Local Repository in IntelliJ
 
  In the top menu, select `VCS` > `Enable Version Control Integration...`
  ![enter image description here](https://i.imgur.com/g8OIi3R.png)
