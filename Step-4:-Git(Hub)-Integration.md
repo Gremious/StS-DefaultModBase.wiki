@@ -116,7 +116,7 @@ You can press `Add`, and changes to that file will start being tracked.
 
 You'll notice that new files are highlighted in green, while changed ones already under VCS in blue. You can read about the colorings [here](https://www.jetbrains.com/help/idea/file-status-highlights.html).
 
-Once you want to commit some changes, the fastest way is to simply press Alt+F12 (Though I do recommend binding that to something faster/nicer like Alt+ `for)  to open the terminal and type
+Once you want to commit some changes, the fastest way is to simply press Alt+F12 (Though I do recommend binding that to something faster/nicer like Alt+ ` )  to open the terminal and type
 
 ```git commit -am "Added my cool card, or whatever your commit message is"```
 
