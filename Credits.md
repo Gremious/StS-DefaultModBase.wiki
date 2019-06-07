@@ -1,4 +1,4 @@
-Great big thank you to [alexdriedger](https://github.com/alexdriedger) and [Kobting](https://github.com/Kobting) for the original version of the "How to mod" guide this wiki is based on.
+Great big thank you to [alexdriedger](https://github.com/alexdriedger) and [Kobting](https://github.com/Kobting) for the original version of the "How to mod" guide this wiki is based on. Also thanks Alex for general help and ideas!
 
 [Bug Sniper](https://github.com/bug-sniper) for sniping bugs.
 
