@@ -4,7 +4,7 @@ Great big thank you to [alexdriedger](https://github.com/alexdriedger) and [Kobt
 
 [kiooeht](https://github.com/kiooeht) in order to up his credit count (and the whole lot of the individual bits of help he provided).
 
-[Reina](https://github.com/ReinaSHSL) for refacorting and helping with/cleaning up my code.
+[Reina](https://github.com/ReinaSHSL) for helping with my code and refacorting to ensure good coding practices. Also Thanks to Kio and Reina both for the no-edit zone code.
 
 #modding for being #modding <3
 
