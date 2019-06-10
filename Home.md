@@ -27,8 +27,7 @@ The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wi
 	 - [Uncommented, clonable "quickstart" branch;](https://github.com/Gremious/StS-DefaultModBase/tree/quickStart)
 
 TODO:
-1. Refactor the default to be cloneable across all branches
-2. Tutorial how to clone it to IntelliJ/setup git integration
+1. Refactor the default to be cloneable across all branches?
 ---
 
 ### Gettings Started:
