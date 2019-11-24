@@ -25,9 +25,6 @@ The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wi
 	 	 * [TODO: Events]()
 	 	 * [TODO: Base-Class Cards]()
 	 - [Uncommented, clonable "quickstart" branch;](https://github.com/Gremious/StS-DefaultModBase/tree/quickStart)
-
-TODO:
-1. Refactor the default to be cloneable across all branches?
 ---
 
 ### Gettings Started:
