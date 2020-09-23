@@ -24,7 +24,7 @@ The Default Mod Base is an over-commented 'tutorial/start-from' mod for those wi
 	 	 * [Relics](https://github.com/Gremious/StS-DefaultModBase/tree/onlyRelics)
 	 	 * [TODO: Events]()
 	 	 * [TODO: Base-Class Cards]()
-	 - [Uncommented, clonable "quickstart" branch;](https://github.com/Gremious/StS-DefaultModBase/tree/quickStart)
+	 - [Uncommented, clonable "quickstart" branch;](https://github.com/Gremious/StS-DefaultModBase/tree/quickStart) (very slightly out of date though you'll have to do auto-load for cards yourself it's just a pain to update)
 ---
 
 ### Gettings Started:
